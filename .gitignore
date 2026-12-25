@@ -1,0 +1,37 @@
+# Raw clinical data (never push)
+data/*
+!data/README.md
+
+# Video, image, and binary caches
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+*.onnx
+*.pt
+*.pth
+
+# Credentials
+kaggle.json
+.env
+*.key
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+._*
+.vscode/
+.idea/
+*.swp
