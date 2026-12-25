@@ -1,0 +1,7 @@
+detektor,ambang,frame_pasien_di_bawah,jumlah_celah,celah_gt_16_frame,celah_median_frame
+yolov10x,0.5 (tanpa pelacak),0.0004863961088311293,40,1,2.0
+yolov10x,0.9 (sigma_l makalah),0.08090895272837817,3314,233,4.0
+yolov10x,0.930 (sigma_l kalibrasi),0.37717738258093936,7749,1287,4.0
+yolox_m_humanart,0.5 (tanpa pelacak),0.009857121143030856,392,31,4.0
+yolox_m_humanart,0.9 (sigma_l makalah),0.4616887064903481,8897,1463,4.0
+yolox_m_humanart,0.891 (sigma_l kalibrasi),0.40284237726098193,8765,1317,4.0

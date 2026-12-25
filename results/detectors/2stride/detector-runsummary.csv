@@ -1,0 +1,9 @@
+detektor,keterangan,video,gagal,frame_per_detik,kotak_per_frame
+yolox_m_humanart,YOLOX-m HumanArt (rtmlib) - detektor Stage 2 lama,73,0,18.3,2.33
+yolox_x_humanart,YOLOX-x HumanArt (rtmlib),73,0,6.6,2.24
+yolo11x,"YOLO11-x COCO (Ultralytics), dengan NMS",73,0,21.3,2.0
+yolov10x,"YOLOv10-x COCO (Ultralytics), tanpa NMS",73,0,23.5,2.01
+rtdetr_x,"RT-DETR-x COCO (Ultralytics), transformer tanpa NMS",73,0,12.1,5.36
+fasterrcnn_r50v2,Faster R-CNN R50-FPN v2 COCO (torchvision),73,0,4.5,3.66
+yolo11x_pose,YOLO11-x-pose COCO (Ultralytics): kotak + 17 keypoint,73,0,19.6,2.02
+rtmo_l,"RTMO-l Body7 (rtmlib): kotak + 17 keypoint, satu tahap (eksperimental)",73,0,15.0,2.5

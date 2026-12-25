@@ -1,0 +1,236 @@
+{
+ "stage": "3b aturan pemilihan pasien (keypoint kaki)",
+ "dibuat": "2026-12-08 18:25:23",
+ "param_3a": {
+  "MIN_TRACK_SEC": 2.0,
+  "BAND_HZ": [
+   0.5,
+   3.0
+  ],
+  "RMS_SEC": 1.0,
+  "WIN_SEC": 4.0,
+  "STEP_SEC": 1.0,
+  "LAG_MAX_SEC": 1.0,
+  "LAG_STEP_FRAMES": 2,
+  "MIN_WIN": 5,
+  "WIN_STD_PCT": 25,
+  "Z_MIN": 0.2,
+  "Z_MARGIN": 0.2,
+  "LAMBDA_POS": 0.5,
+  "LAMBDA_IMU": 0.5,
+  "SEG_PRESENCE": 0.5,
+  "IOU_THR": [
+   0.3,
+   0.5,
+   0.7
+  ],
+  "PERFRAME_THR": 0.5
+ },
+ "param_3b": {
+  "KP_THR": 0.3,
+  "MATCH_IOU": 0.5,
+  "MIN_VALID": 0.5,
+  "LAG_MAX_SEC": 2.0,
+  "LAG_DIAG_SEC": 5.0,
+  "MIN_WIN": 5,
+  "WIN_STD_PCT": 25,
+  "Z_MIN": 0.2,
+  "Z_MARGIN": 0.2,
+  "LAMBDA_IMU": 0.5
+ },
+ "aturan": [
+  "R0",
+  "R4pos",
+  "K1",
+  "K2",
+  "K2f",
+  "K3",
+  "K4imu"
+ ],
+ "sumber_keypoint": "yolo11x_pose",
+ "video": [
+  "PDFE01_1",
+  "PDFE01_2",
+  "PDFE02_1",
+  "PDFE03_1",
+  "PDFE03_2",
+  "PDFE03_3",
+  "PDFE04_1",
+  "PDFE05_1",
+  "PDFE05_2",
+  "PDFE06_1",
+  "PDFE06_2",
+  "PDFE07_1",
+  "PDFE07_2",
+  "PDFE07_3",
+  "PDFE08_1",
+  "PDFE09_1",
+  "PDFE09_2",
+  "PDFE10_1",
+  "PDFE10_2",
+  "PDFE10_3",
+  "PDFE11_1",
+  "PDFE11_2",
+  "PDFE12_1",
+  "PDFE13_1",
+  "PDFE14_1",
+  "PDFE14_2",
+  "PDFE14_3",
+  "PDFE15_1",
+  "PDFE16_1",
+  "PDFE16_2",
+  "PDFE17_1",
+  "PDFE18_1",
+  "PDFE18_2",
+  "PDFE18_3",
+  "PDFE19_1",
+  "PDFE19_2",
+  "PDFE20_1",
+  "PDFE20_2",
+  "PDFE20_3",
+  "PDFE21_1",
+  "PDFE21_2",
+  "PDFE21_3",
+  "PDFE22_1",
+  "PDFE23_1",
+  "PDFE23_2",
+  "PDFE24_1",
+  "PDFE25_1",
+  "PDFE25_2",
+  "PDFE25_3",
+  "PDFE26_1",
+  "PDFE26_2",
+  "PDFE26_3",
+  "PDFE27_1",
+  "PDFE27_2",
+  "PDFE27_3",
+  "PDFE28_1",
+  "PDFE28_2",
+  "PDFE28_3",
+  "PDFE29_1",
+  "PDFE30_1",
+  "PDFE30_2",
+  "PDFE30_3",
+  "PDFE31_1",
+  "PDFE31_2",
+  "PDFE31_3",
+  "PDFE32_1",
+  "PDFE32_2",
+  "PDFE32_3",
+  "PDFE33_1",
+  "PDFE34_1",
+  "PDFE35_1",
+  "PDFE35_2",
+  "PDFE35_3"
+ ],
+ "video_tanpa_imu": [
+  "PDFE10_3",
+  "PDFE30_3"
+ ],
+ "pelacak": {
+  "yolov10x/botsort": [
+   "02b_tracker"
+  ],
+  "yolov10x/bytetrack+aflink_gsi": [
+   "02b_tracker"
+  ],
+  "yolov10x/deepocsort": [
+   "02b_tracker"
+  ],
+  "yolov10x/deepocsort_post": [
+   "02b_tracker"
+  ],
+  "yolov10x/deepsort": [
+   "02b_tracker"
+  ],
+  "yolov10x/iou_mot17frcnn+aflink_gsi": [
+   "02b_tracker"
+  ],
+  "yolov10x/ocsort+aflink_gsi": [
+   "02b_tracker"
+  ],
+  "yolov10x/strongsort": [
+   "02b_tracker"
+  ],
+  "yolov10x/strongsort_pp": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/botsort": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/bytetrack+aflink_gsi": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/deepocsort": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/deepocsort_post": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/deepsort": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/iou_mot17frcnn+aflink_gsi": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/ocsort+aflink_gsi": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/strongsort": [
+   "02b_tracker"
+  ],
+  "yolox_m_humanart/strongsort_pp": [
+   "02b_tracker"
+  ],
+  "yolov10x/cbiou": [
+   "02a5_tracker"
+  ],
+  "yolov10x/hit": [
+   "02a5_tracker"
+  ],
+  "yolox_m_humanart/cbiou": [
+   "02a5_tracker"
+  ],
+  "yolox_m_humanart/hit": [
+   "02a5_tracker"
+  ],
+  "yolov10x/viou_mot17frcnn": [
+   "02c_tracker"
+  ],
+  "yolox_m_humanart/viou_mot17frcnn": [
+   "02c_tracker"
+  ],
+  "yolov10x/bytetrack": [
+   "02a_tracker"
+  ],
+  "yolov10x/iou": [
+   "02a_tracker"
+  ],
+  "yolov10x/iou_mot17frcnn": [
+   "02a_tracker"
+  ],
+  "yolov10x/ocsort": [
+   "02a_tracker"
+  ],
+  "yolov10x/sort": [
+   "02a_tracker"
+  ],
+  "yolox_m_humanart/bytetrack": [
+   "02a_tracker"
+  ],
+  "yolox_m_humanart/iou": [
+   "02a_tracker"
+  ],
+  "yolox_m_humanart/iou_mot17frcnn": [
+   "02a_tracker"
+  ],
+  "yolox_m_humanart/ocsort": [
+   "02a_tracker"
+  ],
+  "yolox_m_humanart/sort": [
+   "02a_tracker"
+  ]
+ },
+ "n_boot": 5000,
+ "seed": 0
+}
